@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "the-train-rush",
+    "title": "The Train Rush",
+    "visible": true,
+    "status": "Wersja 0.14.8",
+    "genre": "Survival FPP",
+    "summary": "Przed tobą 125 wagonów. Dotrzyj do lokomotywy, zanim dopadnie cię Przelot.",
+    "description": "Zaczynasz w wagonie 125. Przeszukuj przedziały, zbieraj zapasy i znajdź drogę do wagonu 001. Gdy zgasną światła, sięgnij po latarkę albo wejdź na dach. Tam pobiegniesz szybciej, ale przed tunelem musisz wrócić do środka.",
+    "requirements": "Windows x64. Launcher zawiera środowisko .NET 8. Instalacja gry wymaga połączenia z internetem i konta z licencją The Train Rush.",
+    "cover": "",
+    "video": "",
+    "trailer": "",
+    "gallery": [
+      {
+        "src": "/art/roof.webp",
+        "caption": "Nocny przejazd na dachu"
+      },
+      {
+        "src": "/art/car.webp",
+        "caption": "Wnętrze wagonu"
+      },
+      {
+        "src": "/art/tunnel.webp",
+        "caption": "Przed wjazdem do tunelu"
+      },
+      {
+        "src": "/art/torch.webp",
+        "caption": "Latarka po zgaśnięciu świateł"
+      }
+    ],
+    "releases": [
+      {
+        "version": "1.3.2",
+        "kind": "launcher",
+        "platform": "Windows",
+        "arch": "x64",
+        "date": "2026-12-14",
+        "file": "https://github.com/KITQUEN/Kitquen-Games-Releases/releases/download/launcher-1.3.2/The-Train-Rush-Launcher-Setup-1.3.2.exe",
+        "size": 69527157,
+        "hash": "487C0C139BBA9D565D7B6FE1B80FBECF1304B52E8D07BC8144059C0BEAFB2451",
+        "notes": "Instalator launchera The Train Rush. Numer wersji dotyczy launchera.",
+        "published": true
+      }
+    ],
+    "news": [
+      {
+        "title": "The Train Rush 0.14.8",
+        "body": "W garderobie pojawiły się Rude Rękawice. W trakcie rundy możesz też kupić wzmocnienie pchnięcia.",
+        "date": "2026-11-26",
+        "published": true
+      }
+    ]
+  },
+  {
+    "slug": "paper-wars",
+    "title": "The Paper Wars",
+    "visible": true,
+    "status": "Wersja 1.1.2",
+    "genre": "Strategia",
+    "summary": "Poprowadź państwo, ustal podatki i zmieniaj granice prowincji na papierowej mapie.",
+    "description": "Rozwijaj miasta i planuj wydatki państwa. Sprawdzaj nastroje społeczne, uchwalaj prawa i negocjuj z sąsiadami. Rozegraj kampanię lokalnie z botami lub stwórz prywatną rozgrywkę ze znajomymi.",
+    "requirements": "Windows. Lokalna kampania z botami działa bez konta.",
+    "cover": "",
+    "video": "",
+    "trailer": "",
+    "gallery": [
+      {
+        "src": "/art/map.webp",
+        "caption": "Mapa polityczna"
+      },
+      {
+        "src": "/art/tax.webp",
+        "caption": "Podatki i grupy społeczne"
+      },
+      {
+        "src": "/art/parliament.webp",
+        "caption": "Zgromadzenie Narodowe"
+      }
+    ],
+    "releases": [
+      {
+        "version": "1.1.2",
+        "kind": "launcher",
+        "platform": "Windows",
+        "arch": "x64",
+        "date": "2026-12-14",
+        "file": "https://github.com/KITQUEN/Kitquen-Games-Releases/releases/download/paper-wars-1.1.2/The-Paper-Wars-1.1.2.exe",
+        "size": 115681928,
+        "hash": "47D063AA258724C8EDF1C23949A8F5CDAD3BFC6438EFFADD62D16476E20F7843",
+        "notes": "Plik startowy The Paper Wars dla Windows.",
+        "published": true
+      }
+    ],
+    "news": [
+      {
+        "title": "The Paper Wars 1.1",
+        "body": "Na mapie pojawiło się 130 prowincji morskich. Floty mogą walczyć o kontrolę nad morzem, a kolonie otrzymują zaopatrzenie z sąsiednich wód.",
+        "date": "",
+        "published": true
+      }
+    ]
+  }
+]
