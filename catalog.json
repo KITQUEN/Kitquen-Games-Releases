@@ -78,20 +78,7 @@
         "caption": "Zgromadzenie Narodowe"
       }
     ],
-    "releases": [
-      {
-        "version": "1.1.2",
-        "kind": "launcher",
-        "platform": "Windows",
-        "arch": "x64",
-        "date": "2026-12-14",
-        "file": "https://github.com/KITQUEN/Kitquen-Games-Releases/releases/download/paper-wars-1.1.2/The-Paper-Wars-1.1.2.exe",
-        "size": 115681928,
-        "hash": "47D063AA258724C8EDF1C23949A8F5CDAD3BFC6438EFFADD62D16476E20F7843",
-        "notes": "Plik startowy The Paper Wars dla Windows.",
-        "published": true
-      }
-    ],
+    "releases": [],
     "news": [
       {
         "title": "The Paper Wars 1.1",
